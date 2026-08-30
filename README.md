@@ -14,7 +14,7 @@ A backend API for a simplified event ticketing platform built with **Django** an
 
 ```bash
 # 1. Clone the repository
-git clone <your-repo-url>
+git clone https://github.com/bhomik27/eventhub
 cd eventhub
 
 # 2. Create and activate a virtual environment
