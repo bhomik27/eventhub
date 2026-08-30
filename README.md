@@ -102,14 +102,25 @@ eventhub/
 │   ├── urls.py            # DefaultRouter registration
 │   ├── middleware.py      # RequestLoggingMiddleware
 │   └── migrations/
+├── screenshots/           # Postman API test screenshots (see below)
 └── db.sqlite3
 ```
 
 ---
 
-## 5. Manual Testing Checklist
+## 5. Postman API Test Screenshots
 
-All verified against a running local server:
+Screenshots verifying the core API flows are in the [`/screenshots`](./screenshots) folder, including:
+
+- **Successful reservation** — `POST /api/reservations/` returning `201 Created`
+- **Overbooking failure** — `POST /api/reservations/` returning `400 Bad Request` with `"Only N seat(s) available."`
+- **Successful cancellation** — `POST /api/reservations/{id}/cancel/` returning `200 OK` with `status: "cancelled"`
+
+---
+
+## 6. Manual Testing Checklist
+
+All verified against a running local server (see [`/screenshots`](./screenshots) for proof of the key flows):
 
 - [x] Create an event
 - [x] List all events
